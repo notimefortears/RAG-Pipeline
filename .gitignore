@@ -1,0 +1,22 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local Databases (ChromaDB)
+chroma_db/
+
+# Streamlit
+.streamlit/
+
+# OS Specific
+.DS_Store
+Thumbs.db
+
+# Large PDF files (Optional: keep this if you don't want to upload your PDFs)
+*.pdf
+
+# Environment variables
+.env
